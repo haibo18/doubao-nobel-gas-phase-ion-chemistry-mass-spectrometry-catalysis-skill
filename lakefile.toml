@@ -1,0 +1,9 @@
+[package]
+name = "doubao-nobel-gas-phase-ion-chemistry-mass-spectrometry-catalysis-skill"
+version = "0.1.0"
+
+[lean]
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
